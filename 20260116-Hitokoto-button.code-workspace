@@ -1,0 +1,19 @@
+{
+	"folders": [
+		{
+			"name": "20260116-Hitokoto-button",
+			"path": "."
+		},
+		{
+			"name": "lib-9341",
+			"path": "../../Downloads/KNJGfx9341-1.1.1/lib-9341"
+		},
+		{
+			"name": "Mpy Remote Workspace",
+			"uri": "pico:/"
+		}
+	],
+	"settings": {
+		"python.languageServer": "Pylance"
+	}
+}
